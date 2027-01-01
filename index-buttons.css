@@ -1,0 +1,95 @@
+div#panel{
+	border: 1px solid rgb(0, 0, 0);
+	background: rgba(255, 255, 255, 0.6);
+	max-width: min-content;
+	position: fixed;
+	top: 4rem;
+	left: 1rem;
+	display: flex;
+}
+div#panel a {
+	color: inherit;
+	color: rgb(255, 255, 255);
+	text-decoration: none;
+	padding: 0.5rem;
+}
+div#panel a:hover{
+	color: rgb(0, 0, 0);
+	background: rgba(255, 255, 0, 0.6);
+}
+div#panel1{
+	border: 2px solid rgb(0, 0, 0);
+	background: rgba(255, 255, 255, 0.6);
+	max-width: min-content;
+	position: fixed;
+	left: 1rem;
+	top: 10rem;
+	display: flex;
+}
+div#panel1 a {
+	color: inherit;
+	color: rgb(255, 255, 255);
+	text-decoration: none;
+	padding: 0.5rem;
+}
+div#panel1 a:hover{
+	color: rgb(0, 0, 0);
+	background: rgba(0, 255, 26, 0.6);
+}
+div#panel2{
+	border: 3px solid #000000;
+	background: rgba(255, 255, 255, 0.6);
+	max-width: min-content;
+	position: fixed;
+	left: 1rem;
+	top: 16.2rem;
+	display: flex;
+}
+div#panel2 a {
+	color: inherit;
+	color: #ffffff;
+	text-decoration: none;
+	padding: 0.5rem;
+}
+div#panel2 a:hover{
+	color: rgb(0, 0, 0);
+	background: rgba(0, 72, 255, 0.6);
+}
+div#panel3{
+	border: 4px solid rgb(0, 0, 0);
+	background: rgba(255, 255, 255, 0.6);
+	max-width: min-content;
+	position: fixed;
+	left: 1rem;
+	top: 20.1rem;
+	display: flex;
+}
+div#panel3 a {
+	color: inherit;
+	color: rgb(255, 255, 255);
+	text-decoration: none;
+	padding: 0.5rem;
+}
+div#panel3 a:hover{
+	color: rgb(0, 0, 0);
+	background: rgba(153, 0, 255, 0.6);
+}
+div#panel4{
+	border: 5px solid rgb(0, 0, 0);
+	background: rgba(255, 255, 255, 0.6);
+	max-width: min-content;
+	position: fixed;
+	left: 1rem;
+	top: 26.4rem;
+	display: flex;
+}
+div#panel4 a {
+	color: inherit;
+	color: rgb(255, 255, 255);
+	text-decoration: none;
+	padding: 0.5rem;
+}
+div#panel4 a:hover{
+	color: rgb(0, 0, 0);
+background: rgba(255, 0, 136, 0.6);
+}
