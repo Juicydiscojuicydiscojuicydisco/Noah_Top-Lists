@@ -1,4 +1,4 @@
-nav#panel{
+nav#panels{
 	border: 1px solid #000000;
 	background: rgba(255, 255, 255, 0.6);
 	max-width: max-content;
@@ -7,13 +7,13 @@ nav#panel{
 	left: 1rem;
 	display: flex;
 }
-nav#panel a {
+nav#panels a {
 	color: inherit;
 	color: #000000;
 	text-decoration: none;
 	padding: 0.5rem;
 }
-nav#panel a:hover{
+nav#panels a:hover{
 	background-color: #000000;
 	color: rgb(255, 255, 255);
 }
